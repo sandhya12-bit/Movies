@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "2",
+      "title": "Dangal",
+      "genre": "Drama",
+      "year": 2016
+    },
+    {
+      "id": "3",
+      "title": "PK",
+      "genre": "comedy/Drama",
+      "year": 2014
+    },
+    {
+      "id": "4",
+      "title": "Zindagi Na Milegi Dobara",
+      "genre": "Drama/Adventure",
+      "year": 2011
+    },
+    {
+      "id": "5",
+      "title": "War",
+      "genre": "Action / Thriller",
+      "year": 2019
+    },
+    {
+      "id": "6",
+      "title": "KGF",
+      "genre": "Action",
+      "year": 2021
+    }
+  ]
+}
